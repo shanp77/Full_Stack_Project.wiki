@@ -33,4 +33,5 @@
 * PATCH /api/tracks/:id - edit existing track
 * DELETE /api/tracks/:id - delete existing track
 
-###
+### tags
+* POST /api/tags/
