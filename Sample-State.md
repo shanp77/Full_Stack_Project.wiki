@@ -48,7 +48,7 @@
       12: {
         id: 12,
         username: "rockFan9384",
-        email: "rockin@hotmail.com
+        email: "rockin@hotmail.com"
       }
     }
   },
