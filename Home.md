@@ -6,8 +6,6 @@
 | id              | integer       | not null, primary key   |
 | username        | string        | not null,indexed, unique|
 | email           | string        | not null, unique        |
-| artist_photo    | string        |                         |
-| banner_image    | string        |                         |
 | password_digest | string        | not null                |
 | session_token   | string        | not null,indexed,unique |
 | created at      | datetime      | not null                |
@@ -15,6 +13,21 @@
 
 * index on username, unique: true
 * index on session_token, unique: true
+
+## Artists
+| column_name     | data_type     | details                 |
+| -------------   |:-------------:|-----------------------  |
+| id              | integer       | not null, primary key   |
+| name            | string        | not null,indexed, unique|
+| user  _id       | integer       | not null                |
+| artist_img_url  | string        |                         |
+| banner_img      | string        |                         |
+| created at      | datetime      | not null                |
+| updated at      | datetime      | not null                |
+
+* index on [name, user_id], unique: true
+* index on user_id, unique: true
+* index on name, unique: true
 
 ## Albums
 | column_name     | data_type     | details                 |
