@@ -8,8 +8,9 @@
 
 ### users
 * POST /api/users - creates a new user
+* DELETE /api/users - delete a user
 
-### users
+### session
 * POST /api/session - sign in
 * DELETE /api/session - sign out
 
@@ -34,4 +35,4 @@
 * DELETE /api/tracks/:id - delete existing track
 
 ### tags
-* POST /api/tags/
+* POST /api/tags
