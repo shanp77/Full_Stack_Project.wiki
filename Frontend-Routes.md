@@ -11,14 +11,33 @@ Components are organized in the following manner:
 Individual routes for the main components, between NavBar and Footer:
 
 * /
-  * Splash
+  * Splash 
+
 * /signup
   * Session Form
+
 * /login
   * Session Form
+
 * /artists/:artistId
-  * ArtistMainPage
+  * ArtistShow
+  * AlbumIndex
+
 * /artists/:artistId/album/:albumId
-  * ArtistAlbumPage
+  * ArtistShow
+  * AlbumShow
+
+* /artists/new
+  * ArtistForm
+
+* /artists/edit
+  *ArtistForm
+
+* /albums/new
+  * AlbumForm
+
+* /albums/:albumId/edit
+  * AlbumForm
+
 * /search
   * SearchResults page
