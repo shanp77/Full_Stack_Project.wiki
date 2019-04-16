@@ -27,7 +27,8 @@
 | created at      | datetime      | not null                |
 | updated at      | datetime      | not null                |
 
-* index on name, unique: true
+* index on [name, artist_id], unique: true
+
 
 ## Tracks
 | column_name     | data_type     | details                 |
@@ -51,9 +52,12 @@
 | created at      | datetime      | not null                |
 | updated at      | datetime      | not null                |
 
+* index on [album_id, tag_id], unique true
+
 ## Tags
 | column_name     | data_type     | details                 |
 | -------------   |:-------------:|-----------------------  |
 | id              | integer       | not null, primary key   |
-| category        | string        | not null                |
+| category        | string        | not null, unique        |
 
+index on category, unique: true
