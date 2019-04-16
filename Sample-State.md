@@ -1,3 +1,4 @@
+```js
 {
   entities: {
     albums: {
@@ -48,8 +49,16 @@
         id: 12,
         username: "rockFan9384",
         email: "rockin@hotmail.com
-        artistImgUrl: "...url"
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      }
+    }
+  },
+    artists: {
+      5: {
+        id: 5,
+        name: "Rock Tribe",
+        userId: 8,
+        artistImgUrl: "url..."
+        bannerImgUrl: "url..."
       }
     }
   },
@@ -58,7 +67,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
-  },
+    
   session: { currentUserId: 25 }
 }
+```
