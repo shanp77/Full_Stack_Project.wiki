@@ -50,15 +50,15 @@
         username: "rockFan9384",
         email: "rockin@hotmail.com"
       }
-    }
-  },
+    },
     artists: {
       5: {
         id: 5,
         name: "Rock Tribe",
         userId: 8,
-        artistImgUrl: "url..."
-        bannerImgUrl: "url..."
+        artistImgUrl: "url...",
+        bannerImgUrl: "url...",
+        artistTags: ["Rock", "Contemporary"]
       }
     }
   },
