@@ -29,4 +29,31 @@
 
 * index on name, unique: true
 
+## Tracks
+| column_name     | data_type     | details                 |
+| -------------   |:-------------:|-----------------------  |
+| id              | integer       | not null, primary key   |
+| title           | string        | not null,indexed, unique|
+| album _id       | integer       | not null, foreign key   |
+| ord             | integer       | not null                |
+| lyrics          | text          |                         |
+| created at      | datetime      | not null                |
+| updated at      | datetime      | not null                |
+
+* index on [title, album_id], unique: true
+
+## AlbumTags
+| column_name     | data_type     | details                 |
+| -------------   |:-------------:|-----------------------  |
+| id              | integer       | not null, primary key   |
+| album _id       | integer       | not null, foreign key   |
+| tag_id          | integer       | not null, foreign key   |
+| created at      | datetime      | not null                |
+| updated at      | datetime      | not null                |
+
+## Tags
+| column_name     | data_type     | details                 |
+| -------------   |:-------------:|-----------------------  |
+| id              | integer       | not null, primary key   |
+| category        | string        | not null                |
 
